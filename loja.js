@@ -1,1 +1,5 @@
-
+class Produto {
+  constructor(){
+    
+  }
+}
